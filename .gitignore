@@ -1,0 +1,4 @@
+dxvk_src/
+dxvk_build/
+*.tzst
+*.tar.xz
